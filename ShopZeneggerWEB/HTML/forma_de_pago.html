@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forma de Pago — SHOPZENEGGER</title>
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/compras.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="principal.html" class="logo">SHOP<span>ZENEGGER</span></a>
+    <div class="nav-icons" style="margin-left: auto;">
+      <a href="compras.html" style="font-size: 0.82rem; font-weight: 600; color: var(--apagado); padding: 0 8px;">
+        ← Regresar
+      </a>
+    </div>
+  </nav>
+
+  <main class="contenido">
+    <h1 style="font-family: var(--display); font-size: 2rem; letter-spacing: 0.04em; margin-bottom: 24px;">
+      FORMA DE PAGO
+    </h1>
+
+    <div class="carrito-layout">
+
+      <!-- OPCIONES + DATOS -->
+      <div>
+
+        <!-- Opciones de pago -->
+        <p style="font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+           color: var(--apagado); margin-bottom: 12px;">Selecciona un método</p>
+
+        <div id="opciones" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px;">
+
+          <div class="opcion-pago activa" onclick="elegirPago(this)">
+            <span>Débito</span>
+            <span style="font-size: 0.8rem; color: var(--apagado);">Visa / Mastercard</span>
+          </div>
+
+          <div class="opcion-pago" onclick="elegirPago(this)">
+            <span>Crédito</span>
+            <span style="font-size: 0.8rem; color: var(--apagado);">Hasta 12 MSI</span>
+          </div>
+
+          <div class="opcion-pago" onclick="elegirPago(this)">
+            <span>OXXO</span>
+            <span style="font-size: 0.8rem; color: var(--apagado);">Pago en efectivo</span>
+          </div>
+
+          <div class="opcion-pago" onclick="elegirPago(this)">
+            <span>SPEI</span>
+            <span style="font-size: 0.8rem; color: var(--apagado);">Transferencia bancaria</span>
+          </div>
+
+        </div>
+
+        <!-- Datos tarjeta -->
+        <div id="datosTargeta">
+          <div class="divider"></div>
+          <p style="font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+             color: var(--apagado); margin-bottom: 14px;">Datos de la tarjeta</p>
+
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <input class="input" type="text" placeholder="Número de tarjeta" maxlength="19" />
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+              <input class="input" type="text" placeholder="MM / AA" maxlength="7" />
+              <input class="input" type="text" placeholder="CVV" maxlength="4" />
+            </div>
+            <input class="input" type="text" placeholder="Nombre en la tarjeta" />
+          </div>
+        </div>
+
+        <!-- Dirección -->
+        <div class="divider"></div>
+        <p style="font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+           color: var(--apagado); margin-bottom: 14px;">Dirección de envío</p>
+
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <input class="input" type="text" placeholder="Calle y número" />
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <input class="input" type="text" placeholder="Ciudad" />
+            <input class="input" type="text" placeholder="Estado" />
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <input class="input" type="text" placeholder="C.P." maxlength="5" />
+            <input class="input" type="tel" placeholder="Teléfono" />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RESUMEN -->
+      <div class="resumen">
+        <h3>Tu pedido</h3>
+        <div class="resumen-fila"><span>Subtotal</span><span id="resumenSubtotal">$0</span></div>
+        <div class="resumen-fila"><span>Envío</span><span style="color:var(--verde);">Gratis</span></div>
+        <div class="resumen-fila total"><span>Total</span><span id="resumenTotal">$0</span></div>
+
+        <!-- Nombre del cliente (requerido para BD) -->
+        <div style="margin-top: 16px;">
+          <label style="font-size:0.78rem; font-weight:600; text-transform:uppercase;
+                        letter-spacing:0.06em; color:var(--apagado); display:block; margin-bottom:8px;">
+            Tu nombre
+          </label>
+          <input id="inputNombreCliente" class="input" type="text"
+            placeholder="Ej. Carlos Mendoza" style="margin-bottom: 12px;" />
+        </div>
+
+        <button id="btnConfirmar" class="btn btn-verde"
+          style="width:100%; justify-content:center;">
+          Confirmar pago
+        </button>
+
+        <!-- Mensaje de estado -->
+        <p id="msgEstado" style="text-align:center; font-size:0.82rem;
+           margin-top:10px; display:none;"></p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 SHOPZENEGGER</footer>
+
+  <style>
+    .opcion-pago {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      background: var(--gris);
+      border: 1px solid var(--borde);
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: border-color 0.2s;
+    }
+    .opcion-pago:hover  { border-color: var(--apagado); }
+    .opcion-pago.activa { border-color: var(--rojo); }
+  </style>
+
+  <script>
+    function elegirPago(el) {
+      document.querySelectorAll('.opcion-pago').forEach(o => o.classList.remove('activa'));
+      el.classList.add('activa');
+    }
+  </script>
+
+  <script src="../JS/carrito.js"></script>
+  <script src="../JS/pago.js"></script>
+</body>
+</html>
