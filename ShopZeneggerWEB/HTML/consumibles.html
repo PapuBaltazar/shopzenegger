@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consumibles — SHOPZENEGGER</title>
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/consumibles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="principal.html" class="logo">SHOP<span>ZENEGGER</span></a>
+    <div class="nav-links">
+      <a href="consumibles.html" class="activo">Consumibles</a>
+      <a href="ropa.html">Ropa</a>
+      <a href="accesorios.html">Accesorios</a>
+    </div>
+    <div class="nav-icons">
+      <a href="carrito.html"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="inisiosesion.html"><i class="fa-solid fa-user"></i></a>
+    </div>
+  </nav>
+
+  <main class="contenido">
+
+    <div class="cat-header">
+      <h1>CONSUMIBLES</h1>
+      <p>Proteínas, creatinas, pre-entrenos y más</p>
+    </div>
+
+    <input class="input" type="text" placeholder="Buscar consumibles…"
+      style="max-width: 440px; margin-bottom: 20px;" />
+
+    <div class="filtros">
+      <button class="filtro activo">Todos</button>
+      <button class="filtro">Proteína</button>
+      <button class="filtro">Pre-Entreno</button>
+      <button class="filtro">Creatina</button>
+      <button class="filtro">Mass Gainer</button>
+      <button class="filtro">BCAA</button>
+    </div>
+
+    <div class="grid-productos" id="gridConsumibles">
+
+      <div class="producto" data-categoria="Proteína">
+        <div class="producto-img">
+          <span class="emoji-logic">🥤</span>
+          <img src="../img/productos/whey-gold.jpg" alt="Whey Gold Standard" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">Optimum Nutrition</p>
+          <p class="producto-nombre">Whey Gold Standard</p>
+          <p class="producto-precio">$899</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Whey Gold Standard" data-marca="Optimum Nutrition" data-emoji="🥤" data-precio="899">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="Pre-Entreno">
+        <div class="producto-img">
+          <span class="emoji-logic">⚡</span>
+          <img src="../img/productos/c4-preworkout.jpg" alt="C4 Pre-Workout" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">Cellucor</p>
+          <p class="producto-nombre">C4 Pre-Workout</p>
+          <p class="producto-precio">$649</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="C4 Pre-Workout" data-marca="Cellucor" data-emoji="⚡" data-precio="649">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="Mass Gainer">
+        <div class="producto-img">
+          <span class="emoji-logic">💪</span>
+          <img src="../img/productos/super-mass.jpg" alt="Super Mass Gainer" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">Dymatize</p>
+          <p class="producto-nombre">Super Mass Gainer</p>
+          <p class="producto-precio">$1,199</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Super Mass Gainer" data-marca="Dymatize" data-emoji="💪" data-precio="1199">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="Creatina">
+        <div class="producto-img">
+          <span class="emoji-logic">🔬</span>
+          <img src="../img/productos/creatina-platinum.jpg" alt="Creatina Platinum" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">MuscleTech</p>
+          <p class="producto-nombre">Creatina Platinum</p>
+          <p class="producto-precio">$349</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Creatina Platinum" data-marca="MuscleTech" data-emoji="🔬" data-precio="349">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="BCAA">
+        <div class="producto-img">
+          <span class="emoji-logic">🌿</span>
+          <img src="../img/productos/amino-x.jpg" alt="Amino X BCAA" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">BSN</p>
+          <p class="producto-nombre">Amino X BCAA</p>
+          <p class="producto-precio">$479</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Amino X BCAA" data-marca="BSN" data-emoji="🌿" data-precio="479">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="Proteína">
+        <div class="producto-img">
+          <span class="emoji-logic">💊</span>
+          <img src="../img/productos/opti-men.jpg" alt="Opti-Men Vitaminas" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">Optimum Nutrition</p>
+          <p class="producto-nombre">Opti-Men Vitaminas</p>
+          <p class="producto-precio">$399</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Opti-Men Vitaminas" data-marca="Optimum Nutrition" data-emoji="💊" data-precio="399">+ Agregar</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 SHOPZENEGGER</footer>
+
+  <script src="../JS/carrito.js"></script>
+  <script src="../JS/consumibles.js"></script>
+</body>
+</html>

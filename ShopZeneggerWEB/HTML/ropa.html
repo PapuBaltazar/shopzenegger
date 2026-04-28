@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ropa — SHOPZENEGGER</title>
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/consumibles.css" />
+  <link rel="stylesheet" href="../css/ropa.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="principal.html" class="logo">SHOP<span>ZENEGGER</span></a>
+    <div class="nav-links">
+      <a href="consumibles.html">Consumibles</a>
+      <a href="ropa.html" class="activo">Ropa</a>
+      <a href="accesorios.html">Accesorios</a>
+    </div>
+    <div class="nav-icons">
+      <a href="carrito.html"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="inisiosesion.html"><i class="fa-solid fa-user"></i></a>
+    </div>
+  </nav>
+
+  <main class="contenido">
+
+    <div class="cat-header">
+      <h1>ROPA</h1>
+      <p>Playeras, shorts, hoodies y más</p>
+    </div>
+
+    <input class="input" type="text" placeholder="Buscar ropa…"
+      style="max-width: 440px; margin-bottom: 20px;" />
+
+    <div class="filtros">
+      <button class="filtro activo">Todo</button>
+      <button class="filtro">Playeras</button>
+      <button class="filtro">Shorts</button>
+      <button class="filtro">Hoodies</button>
+      <button class="filtro">Tanks</button>
+    </div>
+
+    <div class="grid-productos">
+
+      <div class="producto" data-categoria="Playeras">
+        <div class="producto-img">
+          <span class="emoji-logic">👕</span>
+          <img src="../img/productos/playera-dryfit.jpg" alt="Playera Dry-Fit" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">SHOPZENEGGER</p>
+          <p class="producto-nombre">Playera Dry-Fit</p>
+          <div class="tallas">
+            <div class="talla">S</div>
+            <div class="talla activa">M</div>
+            <div class="talla">L</div>
+            <div class="talla">XL</div>
+          </div>
+          <p class="producto-precio" style="margin-top: 8px;">$299</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Playera Dry-Fit" data-marca="SHOPZENEGGER" data-emoji="👕" data-precio="299">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="Shorts">
+        <div class="producto-img">
+          <span class="emoji-logic">🩳</span>
+          <img src="../img/productos/shorts-training.jpg" alt="Shorts Training" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">SHOPZENEGGER</p>
+          <p class="producto-nombre">Shorts Training</p>
+          <div class="tallas">
+            <div class="talla">S</div>
+            <div class="talla">M</div>
+            <div class="talla">L</div>
+          </div>
+          <p class="producto-precio" style="margin-top: 8px;">$349</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Shorts Training" data-marca="SHOPZENEGGER" data-emoji="🩳" data-precio="349">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="Hoodies">
+        <div class="producto-img">
+          <span class="emoji-logic">🧣</span>
+          <img src="../img/productos/hoodie-heavyweight.jpg" alt="Hoodie Heavyweight" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">SHOPZENEGGER</p>
+          <p class="producto-nombre">Hoodie Heavyweight</p>
+          <div class="tallas">
+            <div class="talla">M</div>
+            <div class="talla">L</div>
+            <div class="talla">XL</div>
+          </div>
+          <p class="producto-precio" style="margin-top: 8px;">$699</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Hoodie Heavyweight" data-marca="SHOPZENEGGER" data-emoji="🧣" data-precio="699">+ Agregar</button>
+        </div>
+      </div>
+
+      <div class="producto" data-categoria="Tanks">
+        <div class="producto-img">
+          <span class="emoji-logic">🩱</span>
+          <img src="../img/productos/tank-muscle.jpg" alt="Tank Top Muscle" onerror="this.style.display='none'; this.previousElementSibling.style.display='block';" class="img-real">
+        </div>
+        <div class="producto-info">
+          <p class="producto-marca">SHOPZENEGGER</p>
+          <p class="producto-nombre">Tank Top Muscle</p>
+          <div class="tallas">
+            <div class="talla">S</div>
+            <div class="talla">M</div>
+            <div class="talla">L</div>
+          </div>
+          <p class="producto-precio" style="margin-top: 8px;">$199</p>
+          <button class="btn btn-rojo btn-agregar" style="width:100%;margin-top:10px;justify-content:center;" data-nombre="Tank Top Muscle" data-marca="SHOPZENEGGER" data-emoji="🩱" data-precio="199">+ Agregar</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">© 2026 SHOPZENEGGER</footer>
+
+  <script src="../JS/carrito.js"></script>
+  <script src="../JS/ropa.js"></script>
+</body>
+</html>
